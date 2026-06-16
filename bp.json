@@ -1,0 +1,96 @@
+{
+    "producer_account_name": "eosnationftw",
+    "org": {
+	"candidate_name": "EOS Nation",
+	"website": "https://eosnation.io",
+	"ownership_disclosure": "https://eosnation.io/ownership-disclosure",
+	"code_of_conduct": "https://steemit.com/eos/@eosnation/eos-nation-roadmap-on-values-community-project-timeline-finances-and-transparency",
+	"email": "info@eosnation.io",
+	"github_user": ["deniscarriere", "matthewdarwin"],
+	"chain_resources": "https://snapshots.eosnation.io",
+	"branding": {
+	    "logo_256": "https://eosnation.io/logos/logo_256.png",
+	    "logo_1024": "https://eosnation.io/logos/logo_1024.png",
+	    "logo_svg": "https://eosnation.io/logos/logo.svg"
+	},
+	"location": {
+	    "name": "Canada",
+	    "country": "CA",
+	    "latitude": 45.425532,
+	    "longitude": -75.700269
+	},
+	"social": {
+	    "medium": "eosnationbp",
+	    "hive": "eosnation",
+	    "steemit": "eosnation",
+	    "twitter": "EOS_Nation",
+	    "facebook": "groups/EOSNation",
+	    "github": "EOS-Nation",
+	    "telegram": "EOSNation",
+	    "youtube": "channel/UCXgAY9DyooykrubRXw3xK1g",
+	    "reddit": "EOSNation",
+	    "keybase": "eosnation",
+	    "wechat": "Eosnation"
+	}
+    },
+    "nodes": [
+	{
+	    "location": {
+		"name": "Canada",
+		"country": "CA",
+		"latitude": 45.425532,
+		"longitude": -75.700269
+	    },
+	    "node_type": "query",
+	    "full": true,
+	    "features": ["chain-api", "account-query"],
+	    "api_endpoint": "http://eos.api.eosnation.io",
+	    "ssl_endpoint": "https://eos.api.eosnation.io"
+	},
+	{
+	    "location": {
+		"name": "Canada",
+		"country": "CA",
+		"latitude": 45.425532,
+		"longitude": -75.700269
+	    },
+	    "node_type": "seed",
+	    "full": true,
+	    "p2p_endpoint": "eos.seed.eosnation.io:9876"
+	},
+	{
+	    "location": {
+		"name": "Canada",
+		"country": "CA",
+		"latitude": 45.425532,
+		"longitude": -75.700269
+	    },
+	    "node_type": "producer",
+	    "full": false
+	},
+	{
+	    "location": {
+		"name": "Canada",
+		"country": "CA",
+		"latitude": 45.425532,
+		"longitude": -75.700269
+	    },
+	    "node_type": "query",
+	    "full": true,
+	    "features": ["firehose"],
+	    "ssl_endpoint": "https://eos.firehose.pinax.network"
+	},
+	{
+	    "location": {
+		"name": "Canada",
+		"country": "CA",
+		"latitude": 45.425532,
+		"longitude": -75.700269
+	    },
+	    "node_type": "query",
+	    "full": true,
+	    "features": ["substreams"],
+	    "ssl_endpoint": "https://eos.substreams.pinax.network"
+	}
+    ]
+}
